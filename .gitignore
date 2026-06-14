@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 备份与运行日志
+*.bak
+*.log
+results/*.log
+results/verify_report.txt
+results_backup_orig/
+
+# 论文排版/生成脚本(含论文正文)与论文专用插图 —— 不属于实验复现, 不纳入仓库
+build_paper.py
+build_paper.py.bak
+build_short.py
+build_framework_fig.py
+verify_consistency.py
+results/figures/fig0_framework.png
+results/figures/fig0_framework.pdf
+
+# 编辑器 / 操作系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

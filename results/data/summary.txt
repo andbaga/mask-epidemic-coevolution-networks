@@ -1,0 +1,13 @@
+=== Network statistics ===
+ER: {'N': 5000, 'E': 24980, 'k_mean': 9.992, 'k_max': 22, 'heterogeneity': 1.101702018139732, 'clustering': 0.002195953124962413}
+BA: {'N': 5000, 'E': 24975, 'k_mean': 9.99, 'k_max': 242, 'heterogeneity': 2.4054244434624814, 'clustering': 0.011315989449473613}
+WS: {'N': 5000, 'E': 25000, 'k_mean': 10.0, 'k_max': 15, 'heterogeneity': 1.009756, 'clustering': 0.49049624708624706}
+CM_BA: {'N': 5000, 'E': 24839, 'k_mean': 9.9356, 'k_max': 231, 'heterogeneity': 2.3434261383435735, 'clustering': 0.010356407621012937}
+RealSchool: {'N': 240, 'E': 1481, 'k_mean': 12.341666666666667, 'k_max': 30, 'heterogeneity': 1.2475100997966135, 'clustering': 0.46669097796912623}
+ER_null: {'N': 240, 'E': 1468, 'k_mean': 12.233333333333333, 'k_max': 21, 'heterogeneity': 1.0760344200343013, 'clustering': 0.05495020062067276}
+
+=== Critical points (attack-rate peak -> self-limiting min) ===
+topology  p_peak  attack_peak  transition  p_crit  attack_min     drop
+      BA    0.14     0.752325        True    0.22    0.369417 0.382908
+      ER    0.28     0.894958        True    0.42    0.474375 0.420583
+      WS    0.42     0.866658       False     NaN         NaN      NaN
